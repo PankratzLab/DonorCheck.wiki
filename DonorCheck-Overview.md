@@ -48,9 +48,9 @@ For the JFX Launcher (native installer)
   1. Click Apply to save your changes.
 
 * From the pom Maven project (top-level/parent project) run 
-```bash
-C:\Users\JDoe\git\DonorCheck>mvn clean install -P jfx-installer -DskipTests
-```
+    ```bash
+    C:\Users\JDoe\git\DonorCheck>mvn clean install -P jfx-installer -DskipTests
+    ```
   * As mentioned above make sure this command is run using the appropriate JDK
   * Use the `assemble` profile to get a single executable jar found under `${base dir}/target`
   * `-DskipTests` is important because you are running the command from the top-level pom, which means tests for the entire distribution would run (making the build take longer than necessary and may cause the build to fail if required distribution properties have not been set).
